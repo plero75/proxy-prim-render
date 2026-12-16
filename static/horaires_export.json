@@ -1,7 +1,7 @@
 {
   "Hippodrome de Vincennes": {
     "77": {
-      "2026-12-15": [
+      "2026-12-16": [
         {
           "time": "05:20",
           "destination": "Gare de Lyon",
@@ -1442,14 +1442,6 @@
         },
         {
           "time": "19:35",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "19:35",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1468,6 +1460,14 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "19:35",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -1821,10 +1821,10 @@
   },
   "École du Breuil": {
     "201": {
-      "2026-12-15": []
+      "2026-12-16": []
     },
     "77": {
-      "2026-12-15": [
+      "2026-12-16": [
         {
           "time": "05:18",
           "destination": "Gare de Lyon",
@@ -2422,13 +2422,6 @@
         },
         {
           "time": "11:12",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "11:12",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2448,6 +2441,13 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "11:12",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -3359,13 +3359,6 @@
         },
         {
           "time": "20:33",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "20:33",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3385,6 +3378,13 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "20:33",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -3646,7 +3646,7 @@
   },
   "Joinville-le-Pont": {
     "RER A": {
-      "2026-12-15": []
+      "2026-12-16": []
     }
   }
 }
