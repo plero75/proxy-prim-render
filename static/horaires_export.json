@@ -1,7 +1,7 @@
 {
   "Hippodrome de Vincennes": {
     "77": {
-      "2026-12-21": [
+      "2026-12-22": [
         {
           "time": "00:08",
           "destination": "Gare de Lyon",
@@ -1518,6 +1518,14 @@
         },
         {
           "time": "19:35",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "19:35",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1536,14 +1544,6 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "19:35",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -1897,7 +1897,7 @@
   },
   "École du Breuil": {
     "201": {
-      "2026-12-21": [
+      "2026-12-22": [
         {
           "time": "05:30",
           "destination": "Porte Dorée",
@@ -4427,7 +4427,7 @@
       ]
     },
     "77": {
-      "2026-12-21": [
+      "2026-12-22": [
         {
           "time": "00:06",
           "destination": "Gare de Lyon",
@@ -5099,13 +5099,6 @@
         },
         {
           "time": "11:12",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "11:12",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -5125,6 +5118,13 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "11:12",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -5729,6 +5729,13 @@
         },
         {
           "time": "17:20",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "17:20",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -5748,13 +5755,6 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "17:20",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -6036,36 +6036,13 @@
         },
         {
           "time": "20:33",
-          "destination": "Gare de Lyon",
+          "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Porte de Reuilly",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
           "time": "20:33",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "20:53",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -6095,10 +6072,26 @@
           ]
         },
         {
-          "time": "21:13",
-          "destination": "Joinville-le-Pont - RER",
+          "time": "20:53",
+          "destination": "Gare de Lyon",
           "remaining_stops": [
-            "Gare de Joinville-le-Pont"
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Porte de Reuilly",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
           ]
         },
         {
@@ -6122,6 +6115,13 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "21:13",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -6323,7 +6323,7 @@
   },
   "Joinville-le-Pont": {
     "RER A": {
-      "2026-12-21": []
+      "2026-12-22": []
     }
   }
 }
