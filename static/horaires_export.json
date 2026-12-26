@@ -1,9 +1,9 @@
 {
   "Hippodrome de Vincennes": {
     "77": {
-      "2026-12-25": [
+      "2026-12-26": [
         {
-          "time": "06:19",
+          "time": "00:08",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -25,51 +25,7 @@
           ]
         },
         {
-          "time": "06:44",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "07:09",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "07:24",
+          "time": "00:24",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -77,7 +33,7 @@
           ]
         },
         {
-          "time": "07:34",
+          "time": "00:33",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -99,7 +55,239 @@
           ]
         },
         {
-          "time": "07:50",
+          "time": "00:49",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "01:14",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "01:39",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "05:20",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "05:40",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "06:00",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "06:20",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "06:27",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "06:40",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "06:47",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "07:00",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "07:07",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "07:18",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "07:27",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "07:36",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "07:47",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -129,7 +317,7 @@
           ]
         },
         {
-          "time": "08:10",
+          "time": "08:07",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -137,7 +325,7 @@
           ]
         },
         {
-          "time": "08:14",
+          "time": "08:12",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -156,18 +344,18 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "08:27",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
           "time": "08:30",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "08:34",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -189,7 +377,7 @@
           ]
         },
         {
-          "time": "08:49",
+          "time": "08:47",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -197,7 +385,7 @@
           ]
         },
         {
-          "time": "08:54",
+          "time": "08:48",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -219,15 +407,7 @@
           ]
         },
         {
-          "time": "09:09",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "09:14",
+          "time": "09:06",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -249,7 +429,7 @@
           ]
         },
         {
-          "time": "09:28",
+          "time": "09:07",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -257,7 +437,7 @@
           ]
         },
         {
-          "time": "09:32",
+          "time": "09:24",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -279,7 +459,7 @@
           ]
         },
         {
-          "time": "09:46",
+          "time": "09:27",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -287,7 +467,7 @@
           ]
         },
         {
-          "time": "09:50",
+          "time": "09:45",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -306,18 +486,18 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "09:47",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
           "time": "10:04",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "10:08",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -336,18 +516,18 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "10:07",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
           "time": "10:23",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "10:26",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -369,7 +549,7 @@
           ]
         },
         {
-          "time": "10:41",
+          "time": "10:30",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -377,7 +557,7 @@
           ]
         },
         {
-          "time": "10:45",
+          "time": "10:42",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -399,7 +579,7 @@
           ]
         },
         {
-          "time": "10:59",
+          "time": "10:49",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -407,7 +587,7 @@
           ]
         },
         {
-          "time": "11:04",
+          "time": "11:01",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -429,7 +609,7 @@
           ]
         },
         {
-          "time": "11:17",
+          "time": "11:08",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -437,7 +617,7 @@
           ]
         },
         {
-          "time": "11:22",
+          "time": "11:20",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -459,7 +639,7 @@
           ]
         },
         {
-          "time": "11:36",
+          "time": "11:27",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -467,7 +647,7 @@
           ]
         },
         {
-          "time": "11:40",
+          "time": "11:39",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -489,7 +669,7 @@
           ]
         },
         {
-          "time": "11:55",
+          "time": "11:46",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -519,7 +699,7 @@
           ]
         },
         {
-          "time": "12:14",
+          "time": "12:06",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -527,7 +707,7 @@
           ]
         },
         {
-          "time": "12:16",
+          "time": "12:17",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -549,7 +729,7 @@
           ]
         },
         {
-          "time": "12:33",
+          "time": "12:23",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -557,7 +737,7 @@
           ]
         },
         {
-          "time": "12:34",
+          "time": "12:36",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -576,6 +756,14 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "12:39",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -601,7 +789,7 @@
           ]
         },
         {
-          "time": "12:53",
+          "time": "12:55",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -609,7 +797,7 @@
           ]
         },
         {
-          "time": "13:06",
+          "time": "13:08",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -631,7 +819,7 @@
           ]
         },
         {
-          "time": "13:10",
+          "time": "13:11",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -639,7 +827,7 @@
           ]
         },
         {
-          "time": "13:20",
+          "time": "13:24",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -661,7 +849,7 @@
           ]
         },
         {
-          "time": "13:25",
+          "time": "13:28",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -669,7 +857,7 @@
           ]
         },
         {
-          "time": "13:34",
+          "time": "13:40",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -691,7 +879,7 @@
           ]
         },
         {
-          "time": "13:39",
+          "time": "13:45",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -699,7 +887,7 @@
           ]
         },
         {
-          "time": "13:48",
+          "time": "13:55",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -721,7 +909,7 @@
           ]
         },
         {
-          "time": "13:53",
+          "time": "14:04",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -729,7 +917,7 @@
           ]
         },
         {
-          "time": "14:02",
+          "time": "14:10",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -751,7 +939,7 @@
           ]
         },
         {
-          "time": "14:08",
+          "time": "14:20",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -759,37 +947,7 @@
           ]
         },
         {
-          "time": "14:16",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "14:22",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "14:30",
+          "time": "14:25",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -819,7 +977,7 @@
           ]
         },
         {
-          "time": "14:44",
+          "time": "14:40",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -841,7 +999,7 @@
           ]
         },
         {
-          "time": "14:50",
+          "time": "14:52",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -849,7 +1007,7 @@
           ]
         },
         {
-          "time": "14:58",
+          "time": "14:55",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -871,7 +1029,7 @@
           ]
         },
         {
-          "time": "15:04",
+          "time": "15:08",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -879,7 +1037,7 @@
           ]
         },
         {
-          "time": "15:12",
+          "time": "15:10",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -901,7 +1059,7 @@
           ]
         },
         {
-          "time": "15:19",
+          "time": "15:23",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -909,7 +1067,7 @@
           ]
         },
         {
-          "time": "15:26",
+          "time": "15:25",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -931,7 +1089,7 @@
           ]
         },
         {
-          "time": "15:33",
+          "time": "15:38",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -961,7 +1119,7 @@
           ]
         },
         {
-          "time": "15:47",
+          "time": "15:53",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -969,7 +1127,7 @@
           ]
         },
         {
-          "time": "15:54",
+          "time": "15:55",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -988,40 +1146,10 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "16:01",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
           ]
         },
         {
           "time": "16:08",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "16:15",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1029,7 +1157,7 @@
           ]
         },
         {
-          "time": "16:22",
+          "time": "16:10",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1051,7 +1179,7 @@
           ]
         },
         {
-          "time": "16:30",
+          "time": "16:23",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1059,7 +1187,7 @@
           ]
         },
         {
-          "time": "16:36",
+          "time": "16:25",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1081,7 +1209,7 @@
           ]
         },
         {
-          "time": "16:44",
+          "time": "16:38",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1089,7 +1217,7 @@
           ]
         },
         {
-          "time": "16:50",
+          "time": "16:40",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1111,7 +1239,7 @@
           ]
         },
         {
-          "time": "16:58",
+          "time": "16:53",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1119,7 +1247,7 @@
           ]
         },
         {
-          "time": "17:04",
+          "time": "16:55",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1141,7 +1269,7 @@
           ]
         },
         {
-          "time": "17:12",
+          "time": "17:08",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1149,7 +1277,7 @@
           ]
         },
         {
-          "time": "17:18",
+          "time": "17:10",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1171,7 +1299,7 @@
           ]
         },
         {
-          "time": "17:26",
+          "time": "17:23",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1179,7 +1307,7 @@
           ]
         },
         {
-          "time": "17:32",
+          "time": "17:25",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1201,7 +1329,7 @@
           ]
         },
         {
-          "time": "17:41",
+          "time": "17:38",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1209,7 +1337,7 @@
           ]
         },
         {
-          "time": "17:46",
+          "time": "17:40",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1228,18 +1356,18 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "17:53",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "École du Breuil",
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
           "time": "17:55",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "18:00",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1261,7 +1389,7 @@
           ]
         },
         {
-          "time": "18:09",
+          "time": "18:08",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1269,7 +1397,7 @@
           ]
         },
         {
-          "time": "18:14",
+          "time": "18:10",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1299,7 +1427,7 @@
           ]
         },
         {
-          "time": "18:28",
+          "time": "18:25",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1321,7 +1449,7 @@
           ]
         },
         {
-          "time": "18:36",
+          "time": "18:38",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1329,7 +1457,7 @@
           ]
         },
         {
-          "time": "18:42",
+          "time": "18:40",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1351,7 +1479,7 @@
           ]
         },
         {
-          "time": "18:50",
+          "time": "18:53",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1359,7 +1487,7 @@
           ]
         },
         {
-          "time": "18:56",
+          "time": "18:55",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1381,7 +1509,7 @@
           ]
         },
         {
-          "time": "19:04",
+          "time": "19:08",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1411,7 +1539,7 @@
           ]
         },
         {
-          "time": "19:19",
+          "time": "19:23",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1419,7 +1547,7 @@
           ]
         },
         {
-          "time": "19:24",
+          "time": "19:25",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1438,40 +1566,10 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "19:35",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "École du Breuil",
-            "Gare de Joinville-le-Pont"
           ]
         },
         {
           "time": "19:38",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "19:50",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1479,7 +1577,7 @@
           ]
         },
         {
-          "time": "19:54",
+          "time": "19:41",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1501,7 +1599,7 @@
           ]
         },
         {
-          "time": "20:06",
+          "time": "19:55",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1509,7 +1607,7 @@
           ]
         },
         {
-          "time": "20:11",
+          "time": "20:02",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1531,7 +1629,7 @@
           ]
         },
         {
-          "time": "20:21",
+          "time": "20:13",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1539,7 +1637,7 @@
           ]
         },
         {
-          "time": "20:29",
+          "time": "20:27",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1561,7 +1659,7 @@
           ]
         },
         {
-          "time": "20:38",
+          "time": "20:33",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1569,7 +1667,7 @@
           ]
         },
         {
-          "time": "20:47",
+          "time": "20:51",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1591,7 +1689,7 @@
           ]
         },
         {
-          "time": "20:58",
+          "time": "20:53",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1599,29 +1697,7 @@
           ]
         },
         {
-          "time": "21:05",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "21:17",
+          "time": "21:11",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1629,7 +1705,7 @@
           ]
         },
         {
-          "time": "21:23",
+          "time": "21:16",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1651,7 +1727,7 @@
           ]
         },
         {
-          "time": "21:37",
+          "time": "21:34",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1659,7 +1735,7 @@
           ]
         },
         {
-          "time": "21:42",
+          "time": "21:40",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1681,7 +1757,7 @@
           ]
         },
         {
-          "time": "21:58",
+          "time": "21:59",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1689,7 +1765,7 @@
           ]
         },
         {
-          "time": "22:04",
+          "time": "22:05",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1711,7 +1787,7 @@
           ]
         },
         {
-          "time": "22:20",
+          "time": "22:24",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1719,7 +1795,7 @@
           ]
         },
         {
-          "time": "22:29",
+          "time": "22:30",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1741,7 +1817,7 @@
           ]
         },
         {
-          "time": "22:45",
+          "time": "22:48",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1749,7 +1825,7 @@
           ]
         },
         {
-          "time": "22:54",
+          "time": "22:55",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1771,7 +1847,7 @@
           ]
         },
         {
-          "time": "23:10",
+          "time": "23:11",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1779,7 +1855,7 @@
           ]
         },
         {
-          "time": "23:18",
+          "time": "23:20",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1801,7 +1877,7 @@
           ]
         },
         {
-          "time": "23:35",
+          "time": "23:36",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1809,7 +1885,7 @@
           ]
         },
         {
-          "time": "23:43",
+          "time": "23:45",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1831,7 +1907,7 @@
           ]
         },
         {
-          "time": "24:00",
+          "time": "24:01",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "École du Breuil",
@@ -1843,12 +1919,1754 @@
   },
   "École du Breuil": {
     "201": {
-      "2026-12-25": []
+      "2026-12-26": [
+        {
+          "time": "06:03",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "06:27",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "06:33",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "06:35",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "06:56",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "06:58",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "07:17",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "07:19",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "07:38",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "07:40",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "07:59",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "08:01",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "08:21",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "08:22",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "08:43",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "08:45",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "09:04",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "09:07",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "09:25",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "09:29",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "09:46",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "09:51",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "10:07",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "10:13",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "10:28",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "10:34",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "10:50",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "10:54",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "11:12",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "11:17",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "11:35",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "11:38",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "11:58",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "11:59",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "12:20",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "12:21",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "12:41",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "12:48",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "13:04",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "13:18",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "13:31",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "13:49",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "13:59",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "14:19",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "14:29",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "14:44",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "14:59",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "15:09",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "15:29",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "15:29",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "15:34",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "15:52",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "15:52",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "16:10",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "16:12",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "16:28",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "16:28",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "16:44",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "16:46",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "16:59",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "17:02",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "17:11",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "17:16",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "17:23",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "17:28",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "17:35",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "17:40",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "17:47",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "17:52",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "18:00",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "18:04",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "18:13",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "18:16",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "18:26",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "18:28",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "18:39",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "18:41",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "18:52",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "18:54",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "19:05",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "19:07",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "19:18",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "19:20",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "19:31",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "19:33",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "19:44",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "19:47",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "19:57",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "20:01",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "20:10",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "20:15",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "20:23",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "20:29",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "20:35",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "20:44",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "20:51",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "21:00",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "21:08",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "21:16",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "21:25",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "21:32",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "21:41",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "21:48",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "22:01",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "22:04",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "22:21",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "22:24",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        },
+        {
+          "time": "22:41",
+          "destination": "Champigny - Diderot - La Plage",
+          "remaining_stops": [
+            "Diane",
+            "Jacques Decour",
+            "Verdun - La Plage",
+            "Verdun - Charles Floquet",
+            "Bel Air",
+            "Champigny - Diderot - La Plage",
+            "Dagoty",
+            "Gare de Joinville-le-Pont",
+            "Verdun",
+            "Carrefour de la Résistance",
+            "Charles Floquet - Diderot"
+          ]
+        },
+        {
+          "time": "22:44",
+          "destination": "Porte Dorée",
+          "remaining_stops": [
+            "Plaine de la Faluère",
+            "Stade Léo Lagrange",
+            "Demi Lune - Parc Zoologique",
+            "Mortemart",
+            "Pyramide - Parc Floral",
+            "Porte Dorée",
+            "Parc Zoologique",
+            "Alphand",
+            "Tourelle - Daumesnil"
+          ]
+        }
+      ]
     },
     "77": {
-      "2026-12-25": [
+      "2026-12-26": [
         {
-          "time": "06:17",
+          "time": "00:06",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1871,60 +3689,14 @@
           ]
         },
         {
-          "time": "06:42",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "07:07",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "07:28",
+          "time": "00:27",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "07:32",
+          "time": "00:31",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -1944,6 +3716,246 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "00:52",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "01:17",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "01:42",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "05:18",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "05:38",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "05:58",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "06:18",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "06:30",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "06:38",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "06:50",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "06:58",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "07:10",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "07:16",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "07:30",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "07:34",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "07:50",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -1970,14 +3982,7 @@
           ]
         },
         {
-          "time": "07:54",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "08:12",
+          "time": "08:10",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2000,14 +4005,14 @@
           ]
         },
         {
-          "time": "08:14",
+          "time": "08:10",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "08:32",
+          "time": "08:28",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2030,14 +4035,14 @@
           ]
         },
         {
-          "time": "08:34",
+          "time": "08:30",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "08:52",
+          "time": "08:46",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2060,14 +4065,14 @@
           ]
         },
         {
-          "time": "08:53",
+          "time": "08:50",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "09:12",
+          "time": "09:04",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2090,44 +4095,44 @@
           ]
         },
         {
-          "time": "09:13",
+          "time": "09:10",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "09:22",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
           ]
         },
         {
           "time": "09:30",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "09:32",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "09:48",
+          "time": "09:42",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2157,7 +4162,7 @@
           ]
         },
         {
-          "time": "10:06",
+          "time": "10:01",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2180,14 +4185,14 @@
           ]
         },
         {
-          "time": "10:08",
+          "time": "10:10",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "10:24",
+          "time": "10:20",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2210,14 +4215,14 @@
           ]
         },
         {
-          "time": "10:27",
+          "time": "10:33",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "10:43",
+          "time": "10:39",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2240,14 +4245,14 @@
           ]
         },
         {
-          "time": "10:45",
+          "time": "10:52",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "11:02",
+          "time": "10:58",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2270,14 +4275,14 @@
           ]
         },
         {
-          "time": "11:03",
+          "time": "11:11",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "11:20",
+          "time": "11:17",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2300,14 +4305,14 @@
           ]
         },
         {
-          "time": "11:21",
+          "time": "11:30",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "11:38",
+          "time": "11:36",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2330,14 +4335,14 @@
           ]
         },
         {
-          "time": "11:40",
+          "time": "11:49",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "11:56",
+          "time": "11:55",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2360,7 +4365,7 @@
           ]
         },
         {
-          "time": "11:59",
+          "time": "12:09",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
@@ -2390,14 +4395,14 @@
           ]
         },
         {
-          "time": "12:18",
+          "time": "12:26",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "12:32",
+          "time": "12:33",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2420,14 +4425,14 @@
           ]
         },
         {
-          "time": "12:37",
+          "time": "12:42",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "12:50",
+          "time": "12:49",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2450,14 +4455,14 @@
           ]
         },
         {
-          "time": "12:57",
+          "time": "12:58",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "13:04",
+          "time": "13:05",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2487,7 +4492,7 @@
           ]
         },
         {
-          "time": "13:18",
+          "time": "13:21",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2510,14 +4515,14 @@
           ]
         },
         {
-          "time": "13:29",
+          "time": "13:31",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "13:32",
+          "time": "13:37",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2540,14 +4545,14 @@
           ]
         },
         {
-          "time": "13:43",
+          "time": "13:48",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "13:46",
+          "time": "13:52",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2570,14 +4575,37 @@
           ]
         },
         {
-          "time": "13:57",
+          "time": "14:07",
+          "destination": "Gare de Lyon",
+          "remaining_stops": [
+            "Nicolaï",
+            "Hippodrome de Vincennes",
+            "Vacassy - Santé publique",
+            "Plateau de Gravelle",
+            "Route de la Terrasse",
+            "Hôpitaux de Saint-Maurice",
+            "Porte de Charenton",
+            "Wattignies - Gravelle",
+            "Gare de Bercy",
+            "Ministère de l'Economie et des Finances",
+            "Dugommier",
+            "Gare de Lyon",
+            "Charenton - Wattignies",
+            "Porte de Reuilly",
+            "Gravelle - Reuilly",
+            "Gravelle - Liberté",
+            "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "14:07",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "14:00",
+          "time": "14:22",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2600,14 +4628,14 @@
           ]
         },
         {
-          "time": "14:12",
+          "time": "14:23",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "14:14",
+          "time": "14:37",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2630,14 +4658,14 @@
           ]
         },
         {
-          "time": "14:26",
+          "time": "14:39",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "14:28",
+          "time": "14:52",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2660,14 +4688,14 @@
           ]
         },
         {
-          "time": "14:40",
+          "time": "14:55",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "14:42",
+          "time": "15:07",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2690,14 +4718,14 @@
           ]
         },
         {
-          "time": "14:54",
+          "time": "15:11",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "14:56",
+          "time": "15:22",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2720,74 +4748,14 @@
           ]
         },
         {
-          "time": "15:08",
+          "time": "15:26",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "15:10",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "15:23",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "15:24",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
           ]
         },
         {
           "time": "15:37",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "15:38",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2810,7 +4778,7 @@
           ]
         },
         {
-          "time": "15:51",
+          "time": "15:41",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
@@ -2840,14 +4808,14 @@
           ]
         },
         {
-          "time": "16:05",
+          "time": "15:56",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "16:06",
+          "time": "16:07",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2870,14 +4838,14 @@
           ]
         },
         {
-          "time": "16:19",
+          "time": "16:11",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "16:20",
+          "time": "16:22",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2900,14 +4868,14 @@
           ]
         },
         {
-          "time": "16:34",
+          "time": "16:26",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "16:34",
+          "time": "16:37",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2930,7 +4898,14 @@
           ]
         },
         {
-          "time": "16:48",
+          "time": "16:41",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "16:52",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2953,14 +4928,14 @@
           ]
         },
         {
-          "time": "16:48",
+          "time": "16:56",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "17:02",
+          "time": "17:07",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -2983,21 +4958,14 @@
           ]
         },
         {
-          "time": "17:02",
+          "time": "17:11",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "17:16",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "17:16",
+          "time": "17:22",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3020,7 +4988,14 @@
           ]
         },
         {
-          "time": "17:30",
+          "time": "17:26",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "17:37",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3043,14 +5018,14 @@
           ]
         },
         {
-          "time": "17:30",
+          "time": "17:41",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "17:44",
+          "time": "17:52",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3073,14 +5048,14 @@
           ]
         },
         {
-          "time": "17:45",
+          "time": "17:56",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "17:58",
+          "time": "18:07",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3103,14 +5078,14 @@
           ]
         },
         {
-          "time": "17:59",
+          "time": "18:11",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "18:12",
+          "time": "18:22",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3130,17 +5105,17 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "18:13",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
           ]
         },
         {
           "time": "18:26",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "18:37",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3163,14 +5138,14 @@
           ]
         },
         {
-          "time": "18:27",
+          "time": "18:41",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "18:40",
+          "time": "18:52",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3193,51 +5168,14 @@
           ]
         },
         {
-          "time": "18:40",
+          "time": "18:56",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "18:54",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "18:54",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
           ]
         },
         {
           "time": "19:07",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "19:08",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3257,6 +5195,13 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
+          ]
+        },
+        {
+          "time": "19:10",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -3283,44 +5228,14 @@
           ]
         },
         {
-          "time": "19:23",
+          "time": "19:26",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "19:36",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
           ]
         },
         {
           "time": "19:38",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "19:52",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3343,14 +5258,21 @@
           ]
         },
         {
-          "time": "19:53",
+          "time": "19:41",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "20:09",
+          "time": "19:58",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "19:59",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3373,7 +5295,7 @@
           ]
         },
         {
-          "time": "20:09",
+          "time": "20:16",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
@@ -3381,13 +5303,6 @@
         },
         {
           "time": "20:24",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
-          ]
-        },
-        {
-          "time": "20:27",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3410,14 +5325,14 @@
           ]
         },
         {
-          "time": "20:41",
+          "time": "20:36",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "20:45",
+          "time": "20:49",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3440,14 +5355,21 @@
           ]
         },
         {
-          "time": "21:01",
+          "time": "20:56",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "21:03",
+          "time": "21:13",
+          "destination": "Joinville-le-Pont - RER",
+          "remaining_stops": [
+            "Gare de Joinville-le-Pont"
+          ]
+        },
+        {
+          "time": "21:14",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3470,14 +5392,14 @@
           ]
         },
         {
-          "time": "21:20",
+          "time": "21:36",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "21:21",
+          "time": "21:38",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3497,36 +5419,6 @@
             "Gravelle - Reuilly",
             "Gravelle - Liberté",
             "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "21:40",
-          "destination": "Gare de Lyon",
-          "remaining_stops": [
-            "Nicolaï",
-            "Hippodrome de Vincennes",
-            "Vacassy - Santé publique",
-            "Plateau de Gravelle",
-            "Route de la Terrasse",
-            "Hôpitaux de Saint-Maurice",
-            "Porte de Charenton",
-            "Wattignies - Gravelle",
-            "Gare de Bercy",
-            "Ministère de l'Economie et des Finances",
-            "Dugommier",
-            "Gare de Lyon",
-            "Charenton - Wattignies",
-            "Porte de Reuilly",
-            "Gravelle - Reuilly",
-            "Gravelle - Liberté",
-            "Gravelle - Jaurès"
-          ]
-        },
-        {
-          "time": "21:40",
-          "destination": "Joinville-le-Pont - RER",
-          "remaining_stops": [
-            "Gare de Joinville-le-Pont"
           ]
         },
         {
@@ -3537,7 +5429,7 @@
           ]
         },
         {
-          "time": "22:02",
+          "time": "22:03",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3560,14 +5452,14 @@
           ]
         },
         {
-          "time": "22:23",
+          "time": "22:26",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "22:27",
+          "time": "22:28",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3590,14 +5482,14 @@
           ]
         },
         {
-          "time": "22:48",
+          "time": "22:50",
           "destination": "Joinville-le-Pont - RER",
           "remaining_stops": [
             "Gare de Joinville-le-Pont"
           ]
         },
         {
-          "time": "22:52",
+          "time": "22:53",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3627,7 +5519,7 @@
           ]
         },
         {
-          "time": "23:16",
+          "time": "23:18",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3657,7 +5549,7 @@
           ]
         },
         {
-          "time": "23:41",
+          "time": "23:43",
           "destination": "Gare de Lyon",
           "remaining_stops": [
             "Nicolaï",
@@ -3691,7 +5583,7 @@
   },
   "Joinville-le-Pont": {
     "RER A": {
-      "2026-12-25": []
+      "2026-12-26": []
     }
   }
 }
